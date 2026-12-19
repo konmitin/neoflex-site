@@ -1,0 +1,36 @@
+.header {
+  padding: 1rem 0rem;
+  &__container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  &__logo {
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 112%;
+    color: #b4387a;
+  }
+}
+
+.menu {
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  &__link {
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 112%;
+    letter-spacing: 2%;
+    color: var(--gray-2-color);
+
+    &:hover,
+    &.active {
+      color: var(--gold-color);
+    }
+  }
+}

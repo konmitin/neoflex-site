@@ -1,0 +1,113 @@
+* {
+  font-family: "Ubuntu", sans-serif;
+  letter-spacing: 2%;
+  color: black;
+}
+
+body {
+  background: #F5F4FF;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 81.25rem;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+  padding-top: 3rem;
+}
+
+.title {
+  color: var(--dark-color);
+  font-weight: 600;
+}
+.title_h1 {
+  font-weight: 600;
+  font-size: 3rem;
+}
+.title_h2 {
+  line-height: 147.4%;
+  color: black;
+  font-size: 1.875rem;
+}
+.title_h3 {
+  font-size: 1.25rem;
+}
+
+.text {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.button {
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  line-height: 112%;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+
+  &_primary {
+    color: white;
+    background: var(--blue-color);
+    &:hover {
+      background: var(--clay-color);
+    }
+  }
+}
+
+.top-banner {
+  &__container {
+    display: flex;
+    align-items: center;
+    gap: 7.6094rem;
+
+    padding: 3rem 2rem;
+    background: linear-gradient(
+      180.8deg,
+      rgba(203, 213, 224, 0.624) 34.33%,
+      rgba(254, 235, 200, 0.56) 64.27%
+    );
+    box-shadow:
+      0px 0px 8px rgba(0, 0, 0, 0.08),
+      0px 2px 4px rgba(0, 0, 0, 0.2);
+    border-radius: 1.8rem;
+  }
+  &__left {
+    max-width: 40.625rem;
+  }
+  &__title {
+    color: white;
+    margin-bottom: 3rem;
+  }
+  &__description {
+    line-height: 112%;
+    color: #2d3748;
+    margin-bottom: 2rem;
+  }
+
+  &__benefits {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    margin-bottom: 2rem;
+  }
+  &__benefit {
+    .text {
+      line-height: 112%;
+      color: var(--dark-color);
+    }
+  }
+}
